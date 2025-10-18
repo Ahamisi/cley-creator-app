@@ -1,0 +1,239 @@
+{
+  "totalIcons": 22,
+  "categories": {
+    "social": [
+      "instagram",
+      "tiktok",
+      "x",
+      "youtube",
+      "linkedin",
+      "facebook",
+      "pinterest",
+      "threads"
+    ],
+    "commerce": [
+      "shopify",
+      "etsy",
+      "amazon",
+      "depop",
+      "gumroad"
+    ],
+    "media": [
+      "spotify",
+      "apple-music",
+      "soundcloud",
+      "twitch",
+      "podcasts"
+    ],
+    "productivity": [
+      "calendly",
+      "zoom",
+      "notion",
+      "airtable"
+    ]
+  },
+  "brandColors": {
+    "instagram": "#E4405F",
+    "tiktok": "#000000",
+    "x": "#000000",
+    "youtube": "#FF0000",
+    "linkedin": "#0077B5",
+    "facebook": "#1877F2",
+    "pinterest": "#BD081C",
+    "threads": "#000000",
+    "shopify": "#96BF48",
+    "etsy": "#F16521",
+    "amazon": "#FF9900",
+    "depop": "#000000",
+    "gumroad": "#36A9AE",
+    "spotify": "#1DB954",
+    "apple-music": "#FA243C",
+    "soundcloud": "#FF3300",
+    "twitch": "#9146FF",
+    "podcasts": "#9933CC",
+    "calendly": "#006BFF",
+    "zoom": "#2D8CFF",
+    "notion": "#000000",
+    "airtable": "#18BFFF"
+  },
+  "downloadedAt": "2025-10-12T00:24:07.061Z",
+  "missingPlatforms": {
+    "gofundme": {
+      "name": "GoFundMe",
+      "category": "fundraising",
+      "color": "#00B964",
+      "simpleIcon": "gofundme",
+      "description": "Crowdfunding platform for personal causes"
+    },
+    "patreon": {
+      "name": "Patreon",
+      "category": "creator-economy",
+      "color": "#FF424D",
+      "simpleIcon": "patreon",
+      "description": "Membership platform for creators"
+    },
+    "onlyfans": {
+      "name": "OnlyFans",
+      "category": "creator-economy",
+      "color": "#00AFF0",
+      "simpleIcon": "onlyfans",
+      "description": "Content subscription platform"
+    },
+    "substack": {
+      "name": "Substack",
+      "category": "creator-economy",
+      "color": "#FF6719",
+      "simpleIcon": "substack",
+      "description": "Newsletter and podcast platform"
+    },
+    "boomplay": {
+      "name": "Boomplay",
+      "category": "media",
+      "color": "#00D4FF",
+      "simpleIcon": "boomplay",
+      "description": "Music streaming platform"
+    },
+    "bandcamp": {
+      "name": "Bandcamp",
+      "category": "media",
+      "color": "#629AA0",
+      "simpleIcon": "bandcamp",
+      "description": "Music platform for independent artists"
+    },
+    "audiomack": {
+      "name": "Audiomack",
+      "category": "media",
+      "color": "#FFA200",
+      "simpleIcon": "audiomack",
+      "description": "Music streaming and discovery platform"
+    },
+    "vimeo": {
+      "name": "Vimeo",
+      "category": "media",
+      "color": "#1AB7EA",
+      "simpleIcon": "vimeo",
+      "description": "Video hosting and sharing platform"
+    },
+    "rumble": {
+      "name": "Rumble",
+      "category": "media",
+      "color": "#85C742",
+      "simpleIcon": "rumble",
+      "description": "Video sharing platform"
+    },
+    "teespring": {
+      "name": "Teespring",
+      "category": "commerce",
+      "color": "#39ACE6",
+      "simpleIcon": "teespring",
+      "description": "Print-on-demand merchandise platform"
+    },
+    "redbubble": {
+      "name": "Redbubble",
+      "category": "commerce",
+      "color": "#E41321",
+      "simpleIcon": "redbubble",
+      "description": "Print-on-demand marketplace"
+    },
+    "cameo": {
+      "name": "Cameo",
+      "category": "commerce",
+      "color": "#00FF88",
+      "simpleIcon": "cameo",
+      "description": "Personalized video messages from celebrities"
+    },
+    "behance": {
+      "name": "Behance",
+      "category": "professional",
+      "color": "#1769FF",
+      "simpleIcon": "behance",
+      "description": "Creative portfolio platform"
+    },
+    "dribbble": {
+      "name": "Dribbble",
+      "category": "professional",
+      "color": "#EA4C89",
+      "simpleIcon": "dribbble",
+      "description": "Design community and portfolio"
+    },
+    "github": {
+      "name": "GitHub",
+      "category": "professional",
+      "color": "#181717",
+      "simpleIcon": "github",
+      "description": "Code hosting and collaboration platform"
+    },
+    "discord": {
+      "name": "Discord",
+      "category": "communication",
+      "color": "#5865F2",
+      "simpleIcon": "discord",
+      "description": "Voice and text communication platform"
+    },
+    "telegram": {
+      "name": "Telegram",
+      "category": "communication",
+      "color": "#26A5E4",
+      "simpleIcon": "telegram",
+      "description": "Messaging platform"
+    },
+    "slack": {
+      "name": "Slack",
+      "category": "productivity",
+      "color": "#4A154B",
+      "simpleIcon": "slack",
+      "description": "Team communication platform"
+    },
+    "udemy": {
+      "name": "Udemy",
+      "category": "education",
+      "color": "#A435F0",
+      "simpleIcon": "udemy",
+      "description": "Online learning platform"
+    },
+    "skillshare": {
+      "name": "Skillshare",
+      "category": "education",
+      "color": "#00FF88",
+      "simpleIcon": "skillshare",
+      "description": "Online learning community"
+    },
+    "masterclass": {
+      "name": "MasterClass",
+      "category": "education",
+      "color": "#000000",
+      "simpleIcon": "masterclass",
+      "description": "Online learning from experts"
+    },
+    "steam": {
+      "name": "Steam",
+      "category": "gaming",
+      "color": "#171a21",
+      "simpleIcon": "steam",
+      "description": "Digital gaming platform"
+    },
+    "epic-games": {
+      "name": "Epic Games",
+      "category": "gaming",
+      "color": "#313131",
+      "simpleIcon": "epicgames",
+      "description": "Game development and distribution"
+    },
+    "medium": {
+      "name": "Medium",
+      "category": "publishing",
+      "color": "#00AB6C",
+      "simpleIcon": "medium",
+      "description": "Online publishing platform"
+    },
+    "newsletter": {
+      "name": "Newsletter",
+      "category": "publishing",
+      "color": "#FF6B6B",
+      "simpleIcon": "mailchimp",
+      "description": "Email newsletter platform"
+    }
+  },
+  "totalMissingIcons": 25,
+  "downloadedMissingAt": "2025-10-12T00:32:49.041Z"
+}
